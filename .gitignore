@@ -1,0 +1,38 @@
+# --- Python / Virtual Environment ---
+.venv/
+env/
+venv/
+ENV/
+bin/
+lib/
+include/
+*.py[cod]
+*$py.class
+__pycache__/
+
+# --- Django ---
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+.env
+staticfiles/
+media/
+
+# --- Celery / Redis ---
+celerybeat-schedule
+*.log
+
+# --- Docker ---
+.docker/
+# (Optional) Ignore your docker-compose if it contains secrets
+# docker-compose.override.yml
+
+# --- Windows (since you are on PowerShell) ---
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
